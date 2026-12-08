@@ -30,7 +30,7 @@ export const publications: Publication[] = [
   {
     id: "afm-transcriptomics",
     title: "Integrated Spatial Analysis of Atomic Force Microscopy and Transcriptomics Dissects Biophysical Properties of Tumor Ecosystems",
-    authors: "Luthria K, Schultheiss PJ, Shah P, Stihler F, Tagore S, D'Souza EK, González-Tirado S, Sepp AL, Sun D, Maiche S, Brodtman DZ, Walsh ZH, Caprio LA, Hong C, Cakmak ZS, Kothapalli N, Manji GA, Tanevski J, Kam LC, Izar B.",
+    authors: "Luthria K, Schultheiss PJ, Shah P, et al.",
     journal: "Cancer Research",
     year: 2026,
     href: "https://doi.org/10.1158/0008-5472.CAN-25-1550",
