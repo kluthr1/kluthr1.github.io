@@ -34,7 +34,7 @@ export const publications: Publication[] = [
     journal: "Cancer Research",
     year: 2026,
     href: "https://doi.org/10.1158/0008-5472.CAN-25-1550",
-    label: "First author",
+    label: "First author · Cover image",
     visual: "mechanics",
   },
   {
@@ -147,6 +147,7 @@ export const projects: Project[] = [
     details: [
       "Tumors contain malignant, immune, and stromal populations that can be studied together at single-cell and spatial resolution.",
       "My first-author Clinical Cancer Research paper analyzes archival sarcomas and reports cellular programs associated with resistance to immune checkpoint blockade.",
+      "The paper was selected as the cover image for its Clinical Cancer Research issue.",
       "Collaborative work extends this interest to lung cancer brain metastases and single-cell measurements in a pancreatic cancer clinical study.",
       "A Nature study on neuronal activity and small cell lung cancer provides another example of work examining interactions between tumors and their surrounding context.",
     ],
