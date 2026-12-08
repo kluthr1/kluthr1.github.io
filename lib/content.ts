@@ -28,6 +28,16 @@ export type Publication = {
 
 export const publications: Publication[] = [
   {
+    id: "afm-transcriptomics",
+    title: "Integrated Spatial Analysis of Atomic Force Microscopy and Transcriptomics Dissects Biophysical Properties of Tumor Ecosystems",
+    authors: "Luthria K, Schultheiss PJ, Shah P, Stihler F, Tagore S, D'Souza EK, González-Tirado S, Sepp AL, Sun D, Maiche S, Brodtman DZ, Walsh ZH, Caprio LA, Hong C, Cakmak ZS, Kothapalli N, Manji GA, Tanevski J, Kam LC, Izar B.",
+    journal: "Cancer Research",
+    year: 2026,
+    href: "https://doi.org/10.1158/0008-5472.CAN-25-1550",
+    label: "First author",
+    visual: "mechanics",
+  },
+  {
     id: "cancer-dormancy-review",
     title: "Immune evasion in cancer dormancy and metastatic reactivation",
     authors: "Gejman RS, Ling HH, Efe G, Luthria K, Shah P, Izar B.",
@@ -151,12 +161,11 @@ export const projects: Project[] = [
     shortTitle: "Tumor mechanics and spatial cell states",
     description: "Connecting physical properties of tissue with its spatially organized cellular states.",
     details: [
-      "This methods-development project asks how tissue mechanics relates to molecular and cellular organization in human tumors.",
-      "The planned approach combines atomic force microscopy with histology and spatial transcriptomics measured on adjacent sections.",
-      "Tissue registration is used to align physical measurements with spatial molecular information.",
-      "Related spatial publications are listed below; they are separate from this mechanics project.",
+      "This work studies how physical properties of tumor tissue relate to its spatially organized molecular and cellular states.",
+      "My first-author Cancer Research paper integrates atomic force microscopy with transcriptomics to characterize biophysical properties across tumor ecosystems.",
+      "Spatial analysis connects mechanical measurements with transcriptomic profiles to examine how physical and molecular features vary within tumors.",
     ],
-    relatedPublicationIds: ["brain-mets", "melanoma"],
+    relatedPublicationIds: ["afm-transcriptomics", "brain-mets", "melanoma"],
     visual: "mechanics",
   },
   {
